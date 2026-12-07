@@ -2,6 +2,10 @@
 
 适用于 Zotero 10.0.x。将条目加入子分类时，插件会在同一个文献库中为它补齐各级父分类。例如，将 PDF 导入「A → B → C」，同一条目也会出现在「A」和「B」。从文件导入、拖拽文件或把已有条目加入子分类都会触发此操作。
 
+## 风险提示
+
+本插件使用AI生成，未经过完整充分的测试，对数据可靠性和安全性不做任何保证，请在知悉风险后下载。
+
 ## 安装和使用
 
 从 [GitHub Releases](https://github.com/jianjue1/zotero-parent-collections/releases/latest) 下载 `.xpi` 安装包。
